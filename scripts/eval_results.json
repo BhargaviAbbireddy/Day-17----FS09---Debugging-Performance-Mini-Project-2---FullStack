@@ -1,0 +1,161 @@
+{
+  "total_queries": 10,
+  "hit_at_1": 10,
+  "hit_at_3": 10,
+  "relevance_pass_threshold": 7,
+  "passed": true,
+  "avg_latency_ms": 0.43,
+  "p95_latency_ms": 0.85,
+  "results": [
+    {
+      "id": "Q1",
+      "query": "Unable to connect to company VPN from home Wi-Fi, certificate expired warning",
+      "expected_category": "VPN & Network",
+      "top1_title": "Corporate VPN handshake fails with TLS cert expired error",
+      "top1_score": 0.565,
+      "top3_titles": [
+        "#1 Corporate VPN handshake fails with TLS cert expired error (0.565)",
+        "#2 Split-tunnel VPN blocks internal Git and Jira hostnames (0.450)",
+        "#3 Office Wi-Fi drops every 10 minutes on MacBook after OS update (0.407)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.43
+    },
+    {
+      "id": "Q2",
+      "query": "Internal corporate Jira and Git domains do not resolve while on WireGuard",
+      "expected_category": "VPN & Network",
+      "top1_title": "Split-tunnel VPN blocks internal Git and Jira hostnames",
+      "top1_score": 0.5008,
+      "top3_titles": [
+        "#2 Split-tunnel VPN blocks internal Git and Jira hostnames (0.501)",
+        "#3 Office Wi-Fi drops every 10 minutes on MacBook after OS update (0.438)",
+        "#1 Corporate VPN handshake fails with TLS cert expired error (0.405)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.38
+    },
+    {
+      "id": "Q3",
+      "query": "Okta single sign on loops endlessly and throws HTTP 401 unauthorized",
+      "expected_category": "Auth & SSO",
+      "top1_title": "Okta SSO redirects in infinite loop returning HTTP 401",
+      "top1_score": 0.5487,
+      "top3_titles": [
+        "#5 Okta SSO redirects in infinite loop returning HTTP 401 (0.549)",
+        "#6 MFA authenticator app codes rejected after phone replacement (0.521)",
+        "#8 Service account locked out after repeated failed CI logins (0.435)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.33
+    },
+    {
+      "id": "Q4",
+      "query": "Got a new phone and my six-digit authenticator TOTP codes are rejected",
+      "expected_category": "Auth & SSO",
+      "top1_title": "MFA authenticator app codes rejected after phone replacement",
+      "top1_score": 0.5908,
+      "top3_titles": [
+        "#6 MFA authenticator app codes rejected after phone replacement (0.591)",
+        "#7 JWT access token expires prematurely during long file uploads (0.430)",
+        "#5 Okta SSO redirects in infinite loop returning HTTP 401 (0.415)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.34
+    },
+    {
+      "id": "Q5",
+      "query": "Laptop battery drains in under two hours and cooling fan is super noisy",
+      "expected_category": "Laptop & Hardware",
+      "top1_title": "ThinkPad laptop battery drains rapidly and fan runs loudly",
+      "top1_score": 0.5782,
+      "top3_titles": [
+        "#9 ThinkPad laptop battery drains rapidly and fan runs loudly (0.578)",
+        "#10 USB-C docking station fails to detect dual external monitors (0.447)",
+        "#12 External keyboard and trackpad lag intermittently over Bluetooth (0.382)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.35
+    },
+    {
+      "id": "Q6",
+      "query": "Dual external monitors stay black when connected to USB-C docking station",
+      "expected_category": "Laptop & Hardware",
+      "top1_title": "USB-C docking station fails to detect dual external monitors",
+      "top1_score": 0.6573,
+      "top3_titles": [
+        "#10 USB-C docking station fails to detect dual external monitors (0.657)",
+        "#9 ThinkPad laptop battery drains rapidly and fan runs loudly (0.459)",
+        "#12 External keyboard and trackpad lag intermittently over Bluetooth (0.362)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.34
+    },
+    {
+      "id": "Q7",
+      "query": "Fetching order list endpoint hits 504 timeout because of too many SQL queries",
+      "expected_category": "Database & API",
+      "top1_title": "GET /orders endpoint suffers N+1 queries and 504 timeout",
+      "top1_score": 0.551,
+      "top3_titles": [
+        "#13 GET /orders endpoint suffers N+1 queries and 504 timeout (0.551)",
+        "#16 Alembic migration fails with duplicate column on staging DB (0.351)",
+        "#15 PostgreSQL connection pool exhausted during morning traffic spike (0.303)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.35
+    },
+    {
+      "id": "Q8",
+      "query": "Concurrent FastAPI POST writes crash with sqlite database is locked error",
+      "expected_category": "Database & API",
+      "top1_title": "SQLite database locked errors under concurrent FastAPI requests",
+      "top1_score": 0.6209,
+      "top3_titles": [
+        "#14 SQLite database locked errors under concurrent FastAPI requests (0.621)",
+        "#15 PostgreSQL connection pool exhausted during morning traffic spike (0.486)",
+        "#16 Alembic migration fails with duplicate column on staging DB (0.433)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.32
+    },
+    {
+      "id": "Q9",
+      "query": "Users never receive forgot-password email notifications in Outlook inbox",
+      "expected_category": "Email & Collaboration",
+      "top1_title": "Password reset notification emails never arrive in Outlook",
+      "top1_score": 0.6436,
+      "top3_titles": [
+        "#17 Password reset notification emails never arrive in Outlook (0.644)",
+        "#18 Calendar meeting invites from external partners blocked as spam (0.490)",
+        "#20 Shared mailbox permissions missing after department transfer (0.437)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.6
+    },
+    {
+      "id": "Q10",
+      "query": "Vite frontend build crashes with exit code 137 out of memory in CI runner",
+      "expected_category": "CI/CD & Docker",
+      "top1_title": "Docker container killed with exit code 137 OOM during build",
+      "top1_score": 0.6717,
+      "top3_titles": [
+        "#23 Docker container killed with exit code 137 OOM during build (0.672)",
+        "#24 GitHub Actions deploy step fails with missing environment variable (0.507)",
+        "#8 Service account locked out after repeated failed CI logins (0.350)"
+      ],
+      "hit_top1": true,
+      "hit_top3": true,
+      "latency_ms": 0.85
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "pausedData": {
+    "functionName": "searchSimilarKnowledgeBase",
+    "lineNumber": 55,
+    "url": "http://127.0.0.1:5173/src/api.ts",
+    "callStack": [
+      {
+        "functionName": "searchSimilarKnowledgeBase",
+        "lineNumber": 55,
+        "url": "http://127.0.0.1:5173/src/api.ts"
+      },
+      {
+        "functionName": "handleKnowledgeBaseSearch",
+        "lineNumber": 158,
+        "url": "http://127.0.0.1:5173/src/App.tsx"
+      },
+      {
+        "functionName": "executeDispatch",
+        "lineNumber": 14738,
+        "url": ""
+      },
+      {
+        "functionName": "runWithFiberInDEV",
+        "lineNumber": 1131,
+        "url": ""
+      },
+      {
+        "functionName": "processDispatchQueue",
+        "lineNumber": 14774,
+        "url": ""
+      }
+    ],
+    "scopeVariables": [
+      {
+        "scope": "block",
+        "name": "res",
+        "value": "undefined"
+      },
+      {
+        "scope": "local",
+        "name": "query",
+        "value": "VPN certificate expired from home"
+      },
+      {
+        "scope": "local",
+        "name": "ticketId",
+        "value": "undefined"
+      },
+      {
+        "scope": "local",
+        "name": "topK",
+        "value": 3
+      }
+    ]
+  },
+  "networkLog": [
+    {
+      "requestId": "7172B0BF21A147DF2A4E163B522B4499",
+      "url": "http://127.0.0.1:8000/ai/similar",
+      "method": "OPTIONS",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "text/plain"
+    },
+    {
+      "requestId": "22020.17",
+      "url": "http://127.0.0.1:8000/tickets",
+      "method": "GET",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json"
+    },
+    {
+      "requestId": "22020.18",
+      "url": "http://127.0.0.1:8000/tickets",
+      "method": "GET",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json"
+    },
+    {
+      "requestId": "22020.20",
+      "url": "http://127.0.0.1:8000/ai/similar",
+      "method": "POST",
+      "postData": "{\"search_text\":\"VPN certificate expired from home\",\"ticket_id\":null,\"top_k\":3}",
+      "status": 422,
+      "statusText": "Unprocessable Content",
+      "mimeType": "application/json",
+      "responseBody": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"query\"],\"msg\":\"Field required\",\"input\":{\"search_text\":\"VPN certificate expired from home\",\"ticket_id\":null,\"top_k\":3}}]}"
+    }
+  ]
+}

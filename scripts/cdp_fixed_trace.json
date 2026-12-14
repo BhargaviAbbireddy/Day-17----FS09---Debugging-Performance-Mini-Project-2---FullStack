@@ -1,0 +1,50 @@
+{
+  "networkLog": [
+    {
+      "requestId": "3848.17",
+      "url": "http://127.0.0.1:8000/tickets",
+      "method": "GET",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json"
+    },
+    {
+      "requestId": "3848.18",
+      "url": "http://127.0.0.1:8000/tickets",
+      "method": "GET",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json"
+    },
+    {
+      "requestId": "3848.20",
+      "url": "http://127.0.0.1:8000/tickets/28/similar?top_k=3",
+      "method": "GET",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json"
+    },
+    {
+      "requestId": "3F63008C009D47872C949BD2E1BC040D",
+      "url": "http://127.0.0.1:8000/ai/similar",
+      "method": "OPTIONS",
+      "postData": null,
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "text/plain"
+    },
+    {
+      "requestId": "3848.21",
+      "url": "http://127.0.0.1:8000/ai/similar",
+      "method": "POST",
+      "postData": "{\"query\":\"API 504 timeout due to N+1 SQL queries on orders\",\"ticket_id\":28,\"top_k\":3}",
+      "status": 200,
+      "statusText": "OK",
+      "mimeType": "application/json",
+      "responseBody": "{\"query\":\"API 504 timeout due to N+1 SQL queries on orders\",\"embedding_provider\":\"local-hybrid-384d\",\"indexed_count\":24,\"latency_ms\":0.37,\"suggestions\":[{\"ticket_id\":13,\"title\":\"GET /orders endpoint suffers N+1 queries and 504 timeout\",\"category\":\"Database & API\",\"status\":\"resolved\",\"resolution\":\"Replaced lazy loop queries with SQLAlchemy selectinload eager loading and added composite index on (customer_id, created_at).\",\"similarity_score\":0.6192},{\"ticket_id\":14,\"title\":\"SQLite database locked errors under concurrent FastAPI requests\",\"category\":\"Database & API\",\"status\":\"resolved\",\"resolution\":\"Enabled SQLite WAL mode (PRAGMA journal_mode=WAL), configured busy_timeout=5000, and converted routes to async aiosqlite.\",\"similarity_score\":0.4388},{\"ticket_id\":15,\"title\":\"PostgreSQL connection pool exhausted during morning traffic spike\",\"category\":\"Database & API\",\"status\":\"resolved\",\"resolution\":\"Increased SQLAlchemy pool_size=20, max_overflow=10, enabled pool_pre_ping=True, and fixed unclosed session context in worker.\",\"similarity_score\":0.419}]}"
+    }
+  ]
+}

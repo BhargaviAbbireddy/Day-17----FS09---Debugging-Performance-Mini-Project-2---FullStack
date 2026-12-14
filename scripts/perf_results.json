@@ -1,0 +1,39 @@
+{
+  "tickets_sql_queries_before_n_plus_one": 29,
+  "tickets_sql_queries_after_selectinload": 2,
+  "tickets_before_n_plus_one": {
+    "requests": 60,
+    "concurrency": 10,
+    "min_ms": 572.96,
+    "avg_ms": 700.08,
+    "p50_ms": 706.54,
+    "p95_ms": 760.27,
+    "p99_ms": 780.14,
+    "max_ms": 807.36,
+    "rps": 13.8
+  },
+  "tickets_after_async_selectinload": {
+    "requests": 60,
+    "concurrency": 10,
+    "min_ms": 97.03,
+    "avg_ms": 226.64,
+    "p50_ms": 219.04,
+    "p95_ms": 326.03,
+    "p99_ms": 344.8,
+    "max_ms": 348.08,
+    "rps": 40.8
+  },
+  "tickets_p95_speedup_x": 2.33,
+  "ai_similar_search": {
+    "requests": 100,
+    "concurrency": 10,
+    "min_ms": 39.31,
+    "avg_ms": 79.12,
+    "p50_ms": 79.26,
+    "p95_ms": 113.52,
+    "p99_ms": 127.16,
+    "max_ms": 133.85,
+    "rps": 91.8
+  },
+  "ai_p95_under_1500ms": true
+}
